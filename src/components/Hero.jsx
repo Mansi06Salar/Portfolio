@@ -1,4 +1,3 @@
-import profilePhoto from "../assets/profile-photo.png";
 
 const Hero = () => {
   return (
@@ -53,11 +52,62 @@ const Hero = () => {
           <div className="hero-glow"></div>
 
           <div className="hero-image-wrapper">
-            <img
-              src={profilePhoto}
-              alt="Mansi Salar"
-              className="hero-image"
-            />
+            <div
+              style={{
+                height: "100%",
+                minHeight: "400px",
+                display: "flex",
+                flexDirection: "column",
+                justifyContent: "center",
+                padding: "32px",
+                fontFamily: '"Courier New", monospace',
+                fontSize: "0.9rem",
+                lineHeight: "2",
+                color: "#c8cfdd",
+              }}
+            >
+              <p style={{ color: "#8b7cff" }}>
+                // A little about me
+              </p>
+
+              <p>
+                <span style={{ color: "#a99eff" }}>const</span> developer = {"{"}
+              </p>
+
+              <p style={{ paddingLeft: "20px" }}>
+                name: <span style={{ color: "#91d7a5" }}>"Mansi"</span>,
+              </p>
+
+              <p style={{ paddingLeft: "20px" }}>
+                role: <span style={{ color: "#91d7a5" }}>"Software Developer"</span>,
+              </p>
+
+              <p style={{ paddingLeft: "20px" }}>
+                interests: [
+              </p>
+
+              <p style={{ paddingLeft: "40px", color: "#91d7a5" }}>
+                "Full-Stack Development",
+              </p>
+
+              <p style={{ paddingLeft: "40px", color: "#91d7a5" }}>
+                "Artificial Intelligence",
+              </p>
+
+              <p style={{ paddingLeft: "20px" }}>
+                ],
+              </p>
+
+              <p style={{ paddingLeft: "20px" }}>
+                mindset: <span style={{ color: "#91d7a5" }}>"Always learning"</span>
+              </p>
+
+              <p>{"};"}</p>
+
+              <p style={{ marginTop: "24px", color: "#7c6cff" }}>
+                // Building, learning, improving.
+              </p>
+            </div>
           </div>
 
           <div className="hero-code-tag hero-code-tag-top">
